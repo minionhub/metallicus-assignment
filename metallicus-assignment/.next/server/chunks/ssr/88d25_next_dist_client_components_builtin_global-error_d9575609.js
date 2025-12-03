@@ -1,0 +1,3 @@
+module.exports=[42663,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(62716);a.n(d("[project]/Desktop/metallicus-assignment/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},96471,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(62716);a.n(d("[project]/Desktop/metallicus-assignment/node_modules/next/dist/client/components/builtin/global-error.js"))},94410,a=>{"use strict";a.i(42663);var b=a.i(96471);a.n(b)}];
+
+//# sourceMappingURL=88d25_next_dist_client_components_builtin_global-error_d9575609.js.map
